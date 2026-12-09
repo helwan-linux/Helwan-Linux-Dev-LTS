@@ -168,7 +168,7 @@ cinnamon
 nemo-fileroller
 evince
 gedit
-xfce4-terminal
+#xfce4-terminal
 gnome-calculator
 #cheese
 gnome-screenshot
