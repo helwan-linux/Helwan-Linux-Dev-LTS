@@ -364,7 +364,7 @@ hel-process
 helufw
 hel-web-server
 hel-sync
-#hel-stream
+hel-stream
 hel-bootfix
 #hel-builder
 hel-release
