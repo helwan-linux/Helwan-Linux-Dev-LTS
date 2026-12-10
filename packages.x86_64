@@ -369,6 +369,7 @@ hel-bootfix
 #hel-builder
 hel-release
 hpi
+hel-compress
 
 ########################
 #other-helwan-packages##
