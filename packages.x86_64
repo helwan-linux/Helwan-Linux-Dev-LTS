@@ -165,7 +165,7 @@ xterm
 #desktop-environment##
 ###################
 cinnamon
-nemo-fileroller
+#nemo-fileroller
 evince
 gedit
 #xfce4-terminal
