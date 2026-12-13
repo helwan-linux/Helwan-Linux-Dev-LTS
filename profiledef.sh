@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # shellcheck disable=SC2034
 
-iso_name="Helwan-Linux-Dev-LTS"
-iso_label="Helwan-Linux-Dev-LTS-v5.3"
+iso_name="Helwan Honey Badger"
+iso_label="Helwan Honey Badger 1.0"
 iso_publisher="helwanlinux <helwanlinux@gmail.com>"
 iso_application="Helwan Linux Live/Rescue DVD"
-iso_version="v5.3"
+iso_version="v 1.0"
 install_dir="arch"
 buildmodes=('iso')
 bootmodes=('bios.syslinux.mbr' 'bios.syslinux.eltorito'
